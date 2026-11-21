@@ -1,11 +1,3 @@
-const mobileBtn = document.getElementById("mobile-btn");
-const navBar = document.getElementById("nav-bar");
-mobileBtn.addEventListener("click", () => {
-    navBar.classList.toggle("nav-open");
-    mobileBtn.querySelector("i").classList.toggle("fa-bars");
-    mobileBtn.querySelector("i").classList.toggle("fa-xmark");  
-    
-});
 function createDiagonalPattern(backgroundColor, lineColor) {
     const dpr = window.devicePixelRatio || 1;
     const width = 10;
@@ -406,19 +398,14 @@ darkMode.addEventListener("click", () => {
     themeIcon.classList.remove("fa-moon");
     themeIcon.classList.add("fa-sun");
 });
-// active navbar
-const navLinks = document.querySelectorAll('.nav-link');
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navLinks.forEach((item) => item.classList.remove('bg-white', 'text-black'));
-        link.classList.add('bg-white', 'text-black');
-    });
-});
 // button search in header
 const searchToggle = document.getElementById("search-toggle");
 const searchBox = document.getElementById("search-box");
 searchToggle.addEventListener("click", (e) => {
     e.stopPropagation();
+    notificationBox.classList.add("hidden");
+    profileBox.classList.add("hidden");
+    profileArrow.classList.remove("rotate-180");
     searchBox.classList.toggle("hidden");
 });
 document.addEventListener("click", () => {
@@ -446,6 +433,9 @@ const notificationBox = document.getElementById("notification-box");
 const notificationCount = document.getElementById("notification-count");
 notificationToggle.addEventListener("click", (e) => {
     e.stopPropagation();
+    searchBox.classList.add("hidden");
+    profileBox.classList.add("hidden");
+    profileArrow.classList.remove("rotate-180");
     notificationBox.classList.toggle("hidden");
     notificationCount.classList.add("hidden");
 });
@@ -461,6 +451,8 @@ const profileBox = document.getElementById("profile-box");
 const profileArrow = document.getElementById("profile-arrow");
 profileToggle.addEventListener("click", (e) => {
     e.stopPropagation();
+    searchBox.classList.add("hidden");
+    notificationBox.classList.add("hidden");
     profileBox.classList.toggle("hidden");
     profileArrow.classList.toggle("rotate-180");
 });

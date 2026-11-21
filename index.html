@@ -68,10 +68,10 @@
     <link rel="icon" href="assets/svg/favicon.svg" type="image/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-bcg font-font-Manrope dark:bg-bcg-dark">
+<body class="bg-bcg font-font-Manrope overflow-x-hidden dark:bg-bcg-dark">
   <!-- header -->
     <header class="w-[100%] fixed z-[9] py-[1rem]">
-        <div class="container bg-white py-[0.6rem] px-[1rem] rounded-[4rem] dark:bg-bcg-card max-w-none">
+        <div class="container flex items-center justify-between border-noun bg-white py-[0.6rem] px-[1rem] rounded-[4rem] dark:bg-bcg-card max-w-none">
             <!-- logo header -->
             <div class="logo-header">
                 <a href="#" class="flex items-center gap-2">
@@ -79,29 +79,19 @@
                     <p class="text-xl font-bold text-co-500">Quixotic</p>
                 </a>
             </div>
-            <!-- navbar -->
-            <nav id="nav-bar">
-                <ul class="flex items-center gap-2 bg-bcg py-[0.7rem] px-[0.7rem] rounded-[3rem] dark:bg-[#596174]">
-                    <li><a href="#" class="nav-link bg-white  py-[0.5rem] px-[1rem] rounded-[3rem] text-sm font-medium text-black hover:bg-white hover:text-black transition-all duration-[0.5s] dark:text-black dark:hover:text-[#596174]">Dashboard</a></li>
-                    <li><a href="#" class="nav-link py-[0.5rem] px-[1rem] rounded-[3rem] text-sm font-medium text-black hover:bg-white hover:text-black transition-all duration-[0.5s] dark:text-black dark:hover:text-[#596174]">Reports</a></li>
-                    <li><a href="#" class="nav-link py-[0.5rem] px-[1rem] rounded-[3rem] text-sm font-medium text-black hover:bg-white hover:text-black transition-all duration-[0.5s] dark:text-black dark:hover:text-[#596174]">Documents</a></li>
-                    <li><a href="#" class="nav-link py-[0.5rem] px-[1rem] rounded-[3rem] text-sm font-medium text-black hover:bg-white hover:text-black transition-all duration-[0.5s] dark:text-black dark:hover:text-[#596174]">History</a></li>
-                    <li><a href="#" class="nav-link py-[0.5rem] px-[1rem] rounded-[3rem] text-sm font-medium text-black hover:bg-white hover:text-black transition-all duration-[0.5s] dark:text-black dark:hover:text-[#596174]">Contacts</a></li>
-                </ul>
-            </nav>
             <!-- search -->
             <div class="search-header flex items-center gap-4">
                 <button type="button" id="search-toggle">
                     <i class="fas fa-search bg-bcg rounded-[50%] p-[0.8rem] text-[#6F6F6F] hover:-translate-y-[0.3rem] hover:text-black transition-transform duration-[0.5s] dark:bg-[#596174] dark:text-white"></i>
                 </button>
-                <div id="search-box" class="hidden absolute top-[5rem] right-[10rem] z-50 bg-white p-[0.6rem] rounded-[1rem] shadow-lg dark:bg-bcg-card">
+                <div id="search-box" class="hidden absolute top-[5rem] right-[10rem] z-50 bg-white p-[0.6rem] rounded-[1rem] shadow-lg dark:bg-bcg-card max-sm:right-[2rem] max-sm:top-[7rem]">
                     <input id="search-input" type="text" placeholder="Search..." class="rounded-[0.8rem] bg-bcg px-[1rem] py-[0.6rem] text-sm outline-none w-[220px] h-[35px] focus:border-co-500 focus:ring-1 focus:ring-co-500">
                 </div>
                 <button id="notification-toggle" type="button" class="relative">
                     <i class="fas fa-bell bg-bcg rounded-[50%] w-[2.5rem] h-[2.5rem] flex items-center justify-center text-[#6F6F6F] hover:-translate-y-[0.3rem] hover:text-black  transition-transform duration-[0.5s] dark:bg-[#596174] dark:text-white"></i>
                     <span id="notification-count" class="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 flex items-center justify-center bg-[#33b470] text-white text-[10px] font-bold rounded-full">3</span>
                 </button>
-                <div id="notification-box" class="hidden absolute top-[5rem] right-[5rem] z-50 w-[280px] bg-white dark:bg-[#2B3140] p-[1rem] rounded-[1rem]shadow-lg">
+                <div id="notification-box" class="hidden absolute top-[5rem] right-[5rem] z-50 w-[280px] bg-white dark:bg-[#2B3140] p-[1rem] rounded-[1rem]shadow-lg max-sm:right-[2rem] max-sm:top-[7rem]">
                     <div class="flex items-center justify-between mb-[0.8rem]">
                         <h3 class="font-bold text-black dark:text-white">
                             Notifications
@@ -171,12 +161,6 @@
                         </button>
                     </div>
                 </div>
-                <!-- mobile btn -->
-                <div class="hidden div-mobail">
-                    <button id="mobile-btn">
-                        <i class="fa-solid fa-bars text-[#6F6F6F] text-xl"></i>
-                    </button>
-                </div> 
             </div>
         </div>
    </header>   
@@ -191,29 +175,25 @@
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-table-cells-large grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] bg-co-500 text-white text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Dashboard
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Dashboard</span>
                             </li>
                             <li class="relative group">
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-chart-column grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Analytics
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Analytics</span>
                             </li>
                             <li class="relative group">
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-wallet grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Wallet
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Wallet</span>
                             </li>
                             <li class="relative group">
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-rectangle-list grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Transactions
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Transactions</span>
                             </li>
                         </ul>
                     </div>
@@ -223,247 +203,81 @@
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-credit-card grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Cards
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Cards</span>
                             </li>
                             <li class="relative group">
                                 <a href="#" class="sidebar-item">
                                     <i class="fa-solid fa-envelope grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Messages
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Messages</span>
                             </li>
                             <li class="relative group">
                                 <a href="#" class="sidebar-item">
                                    <i class="fa-solid fa-percent grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
                                 </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Offers
-                                </span>
+                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50">Offers</span>
                             </li>
                         </ul>
                     </div>
                 </div>
                 <div class="child-sidebar absolute bottom-[2rem] bg-white w-[100%] py-[0.5rem] rounded-[1.6rem] dark:bg-bcg-card">
                     <ul class="flex flex-col justify-center items-center gap-[0.2rem] py-[0.2rem]">
-                            <li class="relative group">
-                                <a href="#" id="logout-toggle">
-                                    <i class="fas fa-right-from-bracket grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
-                                </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Log Out
-                                </span>
-                            </li>
-                            <li class="relative group">
-                                <a href="#" id="settings-toggle">
+                        <li class="relative group">
+                            <a href="#" id="logout-toggle">
+                                <i class="fas fa-right-from-bracket grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
+                            </a>
+                            <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Log Out</span>
+                        </li>
+                        <li class="relative group">
+                            <a href="#" id="settings-toggle">
                                     <i class="fas fa-cog grid place-items-center w-[2.7rem] h-[2.7rem] rounded-[50%] text-[#6F6F6F] text-lg hover:bg-co-500 hover:text-white transition-all duration-[0.5s] dark:text-white"></i>
-                                </a>
-                                <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Settings
-                                </span>
-                            </li>
+                            </a>
+                            <span class="absolute left-[3.5rem] top-1/2 -translate-y-1/2 bg-[#222] text-white text-xs px-3 py-2 rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 whitespace-nowrap z-50"> Settings</span>
+                        </li>
                     </ul>
                 </div>
             </div>  
             <!-- main content -->
             <div class="pl-[80px] pt-[4.5rem]">
-                <div class="dashboard-scroll"> 
-                    <div class="dashboard-inner">  
-                        <!-- header main content -->
-                        <div class="flex justify-between items-center mb-[1.5rem]">
-                            <h1 class="text-[42px] font-medium dark:text-white">Welcome Back, <span class="text-[#6F6F6F] dark:text-[#596174]"> Sujon </span> </h1>
-                            <form action="#" class="relative flex gap-[1rem] items-center">
-                                <button type="button" id="date-toggle" class="bg-white py-[0.8rem] px-[1.3rem] rounded-[3rem] flex gap-[0.5rem] items-center dark:bg-[#596174] dark:text-white">
-                                    <i class="fas fa-calendar-alt text-[#6F6F6F] dark:text-white"></i>
-                                    <span id="date-text" class="text-sm font-medium">29 Jun, 2025 - 29 August, 2025</span>
-                                    <i class="fas fa-chevron-down text-[#6F6F6F] dark:text-white"></i>
-                                </button>
-                                <!-- Date Range Dropdown -->
-                                <div id="date-box" class="hidden absolute top-[4rem] left-0 z-50 bg-white dark:bg-bcg-card p-[1rem] rounded-[1rem] shadow-xl w-[280px]">
-                                    <div class="flex flex-col gap-[0.8rem]">
-                                        <div>
-                                            <label class="text-xs text-[#6F6F6F]dark:text-gray-300">From</label>
-                                            <input type="date" id="date-from" class="w-full mt-1 rounded-[0.6rem] border-gray-200 text-sm dark:bg-[#3A4152] dark:text-white">
-                                        </div>
-                                        <div>
-                                            <label class="text-xs text-[#6F6F6F] dark:text-gray-300">To</label>
-                                            <input type="date" id="date-to" class="w-full mt-1 rounded-[0.6rem] border-gray-200 text-sm dark:bg-[#3A4152] dark:text-white">
-                                        </div>
-                                        <button type="button" id="date-apply" class="bg-co-500 text-white py-[0.6rem] rounded-[0.6rem] text-sm font-medium">Apply</button>
-                                    </div>
+                <!-- header main content -->
+                <div class="flex justify-between items-center gap-3 mb-[1.5rem] max-md:flex-col max-md:items-start">
+                    <h1 class="text-[42px] font-medium dark:text-white pl-[5px] max-lg:text-[30px]">Welcome Back, <span class="text-[#6F6F6F] dark:text-[#596174]"> Sujon </span> </h1>
+                    <form action="#" class="relative flex gap-[1rem] items-center max-sm:flex-col max-sm:items-start">
+                        <button type="button" id="date-toggle" class="bg-white py-[0.8rem] px-[1.3rem] rounded-[3rem] flex gap-[0.5rem] items-center dark:bg-[#596174] dark:text-white">
+                            <i class="fas fa-calendar-alt text-[#6F6F6F] dark:text-white"></i>
+                            <span id="date-text" class="text-sm font-medium">29 Jun, 2025 - 29 August, 2025</span>
+                            <i class="fas fa-chevron-down text-[#6F6F6F] dark:text-white"></i>
+                        </button>
+                        <!-- Date Range Dropdown -->
+                        <div id="date-box" class="hidden absolute top-[4rem] left-0 z-50 bg-white dark:bg-bcg-card p-[1rem] rounded-[1rem] shadow-xl w-[280px] max-sm:w-[230px]">
+                            <div class="flex flex-col gap-[0.8rem]">
+                                <div>
+                                    <label class="text-xs text-[#6F6F6F]dark:text-gray-300">From</label>
+                                    <input type="date" id="date-from" class="w-full mt-1 rounded-[0.6rem] border-gray-200 text-sm dark:bg-[#3A4152] dark:text-white">
                                 </div>
-                                <button type="button" id="add-wallet-toggle" class="group bg-white py-[0.8rem] px-[1.3rem] rounded-[3rem] flex gap-[0.5rem] items-center hover:translate-y-[-0.2rem] transition-transform duration-[0.5s] dark:bg-[#596174] dark:text-white">
-                                    <i class="fas fa-plus text-[#6F6F6F] group-hover:text-black dark:text-white"></i>
-                                    <span class="text-sm font-medium text-[#6F6F6F] group-hover:text-black dark:text-white">Add New Wallet</span>
-                                </button>
-                            </form>
-                        </div>
-                        <!-- dashboard content -->
-                        <div class="dashboard-content w-full flex justify-between items-start">
-                            <!-- dashboard left -->
-                            <div class="dashboard-left w-[69%] flex flex-col gap-[1.5rem]">
-                                <!-- dashboard left content -->
-                                <div class="flex justify-between items-center">
-                                    <!-- dashboard left content visa -->
-                                    <div class="w-[34%] flex flex-col gap-[1rem]">
-                                        <div class="bg-white rounded-[2rem] flex flex-col gap-[1.5rem] py-[1.5rem] px-[1rem] dark:bg-bcg-card" data-search="payment goal">
-                                            <div class="flex flex-col">
-                                                <div class="flex justify-between items-center">
-                                                    <h2 class="text-[17px] font-semibold dark:text-white">Payment Goal</h2>
-                                                    <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
-                                                        <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
-                                                    </button>
-                                                </div>
-                                                <div>
-                                                    <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total amount goal</p>
-                                                </div>
-                                            </div>
-                                            <div id="wallet-container" class="flex flex-col gap-[1rem]"> 
-                                                <!-- visa card -->
-                                                <div class="flex flex-col gap-[2rem] bg-co-500 rounded-[2rem] p-[1rem]">
-                                                    <div class="flex flex-col">
-                                                        <div class="flex justify-between items-center">
-                                                            <h2 class="text-white text-lg font-bold">VISA</h2>
-                                                            <button type="button"> 
-                                                                <i class="fas fa-wifi text-co-100"></i>
-                                                            </button>
-                                                        </div>
-                                                        <div>
-                                                            <p class="text-[13px] font-normal text-co-100">Credit Card</p>
-                                                        </div>
-                                                    </div>
-                                                    <div>
-                                                        <p class="count-up text-3xl font-semibold text-white">$ 78,989.09</p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="bg-white rounded-[2rem] flex flex-col gap-[1.5rem] py-[1.5rem] px-[1rem] dark:bg-bcg-card" data-search="weekly revenue">
-                                            <div>
-                                                <p class="text-[13px] text-[#6F6F6F] dark:text-co-500">Weekly Revenue</p>
-                                            </div>
-                                            <div class="flex justify-between items-center">
-                                                <div>
-                                                    <p class="count-number text-[26px] font-semibold dark:text-white"> +3,945 USD</p>   
-                                                </div>
-                                                <div>
-                                                    <p class="count-number text-[12px] font-bold text-co-500 bg-co-100 py-[0.4rem] px-[0.8rem] rounded-[2rem]">+12.8%</p>    
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!-- dashboard left content Parent chart -->
-                                    <div class="w-[64%] bg-white rounded-[2rem] flex flex-col gap-[1.5rem] p-[1rem] dark:bg-bcg-card" data-search="engagement rate">
-                                        <!-- dashboard left content Parent chart header -->
-                                        <div class="flex justify-between items-center">
-                                            <div class="flex items-center gap-[0.5rem]">
-                                                <i class="fas fa-chart-column text-[#6F6F6F] bg-bcg w-[2rem] h-[3rem] flex items-center justify-center rounded-[1rem] dark:bg-[#596174] dark:text-white"></i>
-                                                <p class="text-[17px] font-semibold dark:text-white">Engagement Rate</p>
-                                            </div>
-                                            <div class="flex items-center gap-[0.5rem]">
-                                                <form action="#">
-                                                    <div class="relative bg-bcg py-[0.5rem] px-[1rem] rounded-[2rem] flex items-center gap-[0.7rem] dark:bg-[#596174]">
-                                                        <span id="period-indicator" class="absolute bg-co-500 rounded-[2rem] transition-all duration-300"></span>
-                                                        <button id="monthly-btn" type="button" class="relative z-6 text-[13px] font-medium text-[#6F6F6F] py-[0.5rem] px-[1rem] rounded-[2rem] dark:text-white">Monthly</button>
-                                                        <button id="annually-btn" type="button" class="relative z-6 text-[13px] font-medium text-[#6F6F6F] py-[0.5rem] px-[1rem] rounded-[2rem] dark:text-white">Annually</button>
-                                                    </div>
-                                                </form>
-                                                <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s] "> 
-                                                        <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
-                                                </button>
-                                            </div>
-                                        </div>
-                                        <!-- dashboard left content Parent chart child chart -->
-                                        <div class="chart-scroll w-full h-[317px]"> 
-                                            <div class="chart-scroll-content  h-full">
-                                            <canvas id="engagementChart"></canvas>
-                                        </div>
-                                        </div>
-                                    </div>
+                                <div>
+                                    <label class="text-xs text-[#6F6F6F] dark:text-gray-300">To</label>
+                                    <input type="date" id="date-to" class="w-full mt-1 rounded-[0.6rem] border-gray-200 text-sm dark:bg-[#3A4152] dark:text-white">
                                 </div>
-                                <!-- dashboard left table -->
-                                <div class="w-[100%] bg-white rounded-[2rem] flex flex-col gap-[1.5rem] p-[1rem] dark:bg-bcg-card" data-search="payment history">
-                                    <div class="flex flex-col">
-                                        <div class="flex justify-between items-center">
-                                            <h2 class="text-[17px] font-semibold dark:text-white">Payment History</h2>
-                                            <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
-                                                <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
-                                            </button>
-                                        </div>
-                                        <div>
-                                            <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Recent payments history</p>
-                                        </div>
-                                    </div>
-                                    <div class="w-full overflow-x-auto"> 
-                                        <table class="min-w-[750px] flex flex-col">
-                                            <thead>
-                                                <tr class="w-[100%] flex justify-between border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem]">
-                                                    <th class="w-[3rem]"></th>
-                                                    <th class="text-start text-[#6F6F6F] text-sm font-medium w-[8rem] dark:text-white">Name</th>
-                                                    <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Date</th>
-                                                    <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Time</th>
-                                                    <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Status</th>
-                                                    <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Amount</th>
-                                                </tr>
-                                            </thead>
-                                            <tbody>
-                                                <tr class="w-[100%] flex justify-between items-center border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-[#596174] dark:hover:bg-bcg-dark">
-                                                    <td class="w-[3rem]">
-                                                        <img src="assets/images/dribbble.png" alt="dribbble" class="w-[40px] h-[40px] bg-[#FDF2F8] rounded-[50%] p-[0.6rem]">
-                                                    </td>
-                                                    <td class="w-[8rem]">
-                                                        <h3 class="text-sm font-medium dark:text-white">Dribbble Design</h3>
-                                                        <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#A8547</p>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">6 Jun, 2025</td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">10:30 AM
-                                                    </td>
-                                                    <td class="flex items-center gap-[0.4rem] w-[7rem]">
-                                                        <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
-                                                        <span class="text-sm font-medium dark:text-white">Successful</span>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">89,345.23 USD</td>
-                                                </tr>
-                                                <tr class="w-[100%] flex justify-between items-center border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-bcg-dark">
-                                                    <td class="w-[3rem]">
-                                                        <img src="assets/images/google.png" alt="google" class="w-[40px] h-[40px] bg-[#EFF6FF] rounded-[50%] p-[0.6rem]">
-                                                    </td>
-                                                    <td class="w-[8rem]">
-                                                        <h3 class="text-sm font-medium dark:text-white">Google Pay</h3>
-                                                        <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#9J3KK</p>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">15 Jun, 2025</td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">11:45 PM</td>
-                                                    <td class="flex items-center gap-[0.4rem] w-[7rem]">
-                                                        <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
-                                                        <span class="text-sm font-medium dark:text-white">Successful</span>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">12,345.89 USD</td>
-                                                </tr>
-                                                <tr class="w-[100%] flex justify-between items-center py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-bcg-dark">
-                                                    <td class="w-[3rem]">
-                                                        <img src="assets/images/amazon.jpg" alt="amazon" class="w-[40px] h-[40px] bg-[#f3f3f3f6] rounded-[50%] p-[0.6rem]">
-                                                    </td>
-                                                    <td class="w-[8rem]">
-                                                        <h3 class="text-sm font-medium dark:text-white">Amazon shopping</h3>
-                                                        <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#122B4</p>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">14 Jun, 2025</td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">10:15 AM</td>
-                                                    <td class="flex items-center gap-[0.4rem] w-[7rem]">
-                                                        <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
-                                                        <span class="text-sm font-medium dark:text-white">Successful</span>
-                                                    </td>
-                                                    <td class="text-sm font-medium w-[7rem] dark:text-white">32,123.67 USD</td>
-                                                </tr>
-                                            </tbody>
-                                        </table>
-                                    </div>
-                                </div>
+                                <button type="button" id="date-apply" class="bg-co-500 text-white py-[0.6rem] rounded-[0.6rem] text-sm font-medium">Apply</button>
                             </div>
-                            <!-- dashboard right -->
-                            <div class="dashboard-right w-[29%] flex flex-col gap-[1.5rem]">
-                                <!-- dashboard right top -->
-                                <div class="dashboard-right-top py-[1rem] border-solid flex flex-col gap-[1.1rem] bg-white rounded-[2rem] dark:bg-bcg-card" data-search="payment goal">
-                                    <!-- dashboard right header -->
-                                    <div class="flex flex-col px-[1rem]">
+                        </div>
+                        <button type="button" id="add-wallet-toggle" class="group bg-white py-[0.8rem] px-[1.3rem] rounded-[3rem] flex gap-[0.5rem] items-center hover:translate-y-[-0.2rem] transition-transform duration-[0.5s] dark:bg-[#596174] dark:text-white">
+                            <i class="fas fa-plus text-[#6F6F6F] group-hover:text-black dark:text-white"></i>
+                            <span class="text-sm font-medium text-[#6F6F6F] group-hover:text-black dark:text-white">Add New Wallet</span>
+                        </button>
+                    </form>
+                </div>
+                <!-- dashboard content -->
+                <div class="dashboard-content w-full flex justify-between items-start flex-col gap-4">
+                    <!-- dashboard top -->
+                    <div class="dashboard-top flex justify-between items-center w-full gap-[1.5rem]">
+                        <!-- dashboard top content -->
+                        <div class="dashboard-top-visa flex justify-between items-center w-[71%]">
+                            <!-- dashboard top content visa -->
+                            <div class="div-visa-card w-[34%] flex flex-col gap-[1rem]">
+                                <div class="bg-white rounded-[2rem] flex flex-col gap-[1.5rem] py-[1.5rem] px-[1rem] dark:bg-bcg-card" data-search="payment goal">
+                                    <div class="flex flex-col">
                                         <div class="flex justify-between items-center">
                                             <h2 class="text-[17px] font-semibold dark:text-white">Payment Goal</h2>
                                             <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
@@ -471,81 +285,231 @@
                                             </button>
                                         </div>
                                         <div>
-                                            <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total amount goal</p>
+                                                    <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total amount goal</p>
                                         </div>
                                     </div>
-                                    <!-- dashboard right top number -->
-                                    <div class=" px-[1rem]">
-                                        <p class="text-center text-sm text-[#6F6F6F] font-medium dark:text-co-500">Total Balance</p>
-                                        <p id="total-balance" class="text-center font-semibold text-[34px] dark:text-white">$32,678.<span class="text-[#6F6F6F] dark:text-white">90</span></p>
-
-                                    </div>
-                                    <!-- dashboard right top chart -->
-                                    <div>
-                                        <canvas id="balanceChart"></canvas>
-                                    </div>
-                                    <!-- dashboard right top button -->
-                                    <div class="flex justify-center items-center gap-[0.5rem] px-[1rem]">
-                                        <button type="button" id="send-money" class="border border-[#33b470] text-[#33b470] text-sm font-medium py-[0.5rem] px-[1rem] rounded-[3rem] hover:bg-[#33b470] hover:text-white transition-all duration-[0.5s]">Send <i class="fas fa-arrow-up ml-[0.5rem]"></i> </button>
-                                        <button type="button" id="receive-money" class="border border-[#33b470] text-[#33b470] text-sm font-medium py-[0.5rem] px-[1rem] rounded-[3rem] hover:bg-[#33b470] hover:text-white transition-all duration-[0.5s]">Receive <i class="fas fa-arrow-down ml-[0.5rem]"></i></button>
+                                    <div id="wallet-container" class="flex flex-col gap-[1rem]"> 
+                                        <!-- visa card -->
+                                        <div class="flex flex-col gap-[2rem] bg-co-500 rounded-[2rem] p-[1rem]">
+                                            <div class="flex flex-col">
+                                                <div class="flex justify-between items-center">
+                                                    <h2 class="text-white text-lg font-bold">VISA</h2>
+                                                    <button type="button"> 
+                                                        <i class="fas fa-wifi text-co-100"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <p class="text-[13px] font-normal text-co-100">Credit Card</p>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <p class="count-up text-3xl font-semibold text-white max-sm:text-xl">$ 78,989.09</p>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
-                                <!-- dashboard right bottom -->
-                                <div class="dashboard-right-bottom p-[1rem] border-solid flex flex-col gap-[1.5rem] bg-white rounded-[2rem] dark:bg-bcg-card" data-search="amount of oredit">
-                                    <!-- dashboard right bottom header -->
-                                    <div class="py-[1rem] flex flex-col gap-[1rem]">
-                                        <div class="flex items-center justify-start gap-[0.7rem]">
-                                            <div>
-                                                <button type="button"> 
-                                                <i class="fas fa-credit-card w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
-                                            </button>
-                                            </div>
-                                            <div>
-                                                <h2 class="text-[16px] font-semibold dark:text-white">Amount of credit</h2>
-                                                <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total refund amount with fee</p>
-                                            </div>
+                                <div class="bg-white rounded-[2rem] flex flex-col gap-[1.5rem] py-[1.5rem] px-[1rem] dark:bg-bcg-card" data-search="weekly revenue">
+                                    <div>
+                                        <p class="text-[13px] text-[#6F6F6F] dark:text-co-500">Weekly Revenue</p>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <div>
+                                            <p class="count-number text-[26px] font-semibold dark:text-white max-sm:text-xl"> +3,945 USD</p>   
                                         </div>
-                                        <div class="flex items-center justify-start gap-[0.7rem]">
-                                            <p class="count-number text-[28px] font-semibold dark:text-white">$8,945.<span class="text-[#6F6F6F] dark:text-white">89</span></p>
-                                            <p class="count-number text-[12px] bg-co-100 text-co-500 font-bold px-[0.6rem] py-[0.2rem] rounded-[3rem]">+12.8%</p>
+                                        <div>
+                                            <p class="count-number text-[12px] font-bold text-co-500 bg-co-100 py-[0.4rem] px-[0.8rem] rounded-[2rem]">+12.8%</p>    
                                         </div>
                                     </div>
-                                    <!-- dashboard right bottom footer -->
-                                    <div class="p-[1rem] bg-bcg flex flex-col gap-[1.5rem] rounded-[2rem] dark:bg-bcg-dark">
-                                        <div> 
-                                            <div class="flex justify-between items-center">
-                                                <h2 class="text-[17px] font-semibold dark:text-white">Mandatory Payments</h2>
-                                                <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
-                                                    <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-white rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
-                                                </button>
+                                </div>
+                            </div>
+                            <!-- dashboard top content Parent chart -->
+                            <div class="w-[64%] bg-white rounded-[2rem] flex flex-col gap-[1.5rem] p-[1rem] dark:bg-bcg-card" data-search="engagement rate">
+                                <!-- dashboard left content Parent chart header -->
+                                <div class="flex justify-between items-center gap-3 max-sm:flex-col max-sm:items-start">
+                                    <div class="flex items-center gap-[0.5rem]">
+                                        <i class="fas fa-chart-column text-[#6F6F6F] bg-bcg w-[2rem] h-[3rem] flex items-center justify-center rounded-[1rem] dark:bg-[#596174] dark:text-white"></i>
+                                        <p class="text-[17px] font-semibold dark:text-white">Engagement Rate</p>
+                                    </div>
+                                    <div class="flex items-center gap-[0.5rem] max-sm:flex-wrap">
+                                        <form action="#">
+                                            <div class="relative bg-bcg py-[0.5rem] px-[1rem] rounded-[2rem] flex items-center gap-[0.7rem] dark:bg-[#596174]">
+                                                <span id="period-indicator" class="absolute bg-co-500 rounded-[2rem] transition-all duration-300"></span>
+                                                <button id="monthly-btn" type="button" class="relative z-6 text-[13px] font-medium text-[#6F6F6F] py-[0.5rem] px-[1rem] rounded-[2rem] dark:text-white">Monthly</button>
+                                                <button id="annually-btn" type="button" class="relative z-6 text-[13px] font-medium text-[#6F6F6F] py-[0.5rem] px-[1rem] rounded-[2rem] dark:text-white">Annually</button>
                                             </div>
-                                            <div>
-                                                <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Recent payments</p>
-                                            </div>
+                                        </form>
+                                        <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s] "> 
+                                            <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- dashboard left content Parent chart child chart -->
+                                <div class="chart-scroll w-full h-[317px] max-sm:overflow-x-auto max-sm:overflow-y-hidden"> 
+                                    <div class="chart-scroll-content h-full max-sm:min-w-[400px]">
+                                        <canvas id="engagementChart"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- dashboard top right -->
+                        <div class="dashboard-top-right  w-[28%] py-[1rem] border-solid flex flex-col gap-[1.1rem] bg-white rounded-[2rem] dark:bg-bcg-card" data-search="payment goal">
+                            <!-- dashboard top right header -->
+                            <div class="flex flex-col px-[1rem]">
+                                <div class="flex justify-between items-center">
+                                    <h2 class="text-[17px] font-semibold dark:text-white">Payment Goal</h2>
+                                    <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
+                                        <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
+                                    </button>
+                                </div>
+                                <div>
+                                    <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total amount goal</p>
+                                </div>
+                            </div>
+                            <!-- dashboard top right number -->
+                            <div class=" px-[1rem]">
+                                <p class="text-center text-sm text-[#6F6F6F] font-medium dark:text-co-500">Total Balance</p>
+                                <p id="total-balance" class="text-center font-semibold text-[34px] dark:text-white">$32,678.<span class="text-[#6F6F6F] dark:text-white">90</span></p>
+                            </div>
+                            <!-- dashboard top right chart -->
+                            <div>
+                                <canvas id="balanceChart"></canvas>
+                            </div>
+                            <!-- dashboard top right button -->
+                            <div class="flex justify-center items-center gap-[0.5rem] px-[1rem]">
+                                <button type="button" id="send-money" class="border border-[#33b470] text-[#33b470] text-sm font-medium py-[0.5rem] px-[1rem] rounded-[3rem] hover:bg-[#33b470] hover:text-white transition-all duration-[0.5s]">Send <i class="fas fa-arrow-up ml-[0.5rem]"></i> </button>
+                                <button type="button" id="receive-money" class="border border-[#33b470] text-[#33b470] text-sm font-medium py-[0.5rem] px-[1rem] rounded-[3rem] hover:bg-[#33b470] hover:text-white transition-all duration-[0.5s]">Receive <i class="fas fa-arrow-down ml-[0.5rem]"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- dashboard bottom -->
+                    <div class="dashboard-bottom flex gap-[1.5rem] w-full">
+                        <!-- dashboard table -->
+                        <div class="w-[71%] bg-white rounded-[2rem] flex flex-col gap-[1.5rem] p-[1rem] dark:bg-bcg-card" data-search="payment history">
+                            <div class="flex flex-col">
+                                <div class="flex justify-between items-center">
+                                    <h2 class="text-[17px] font-semibold dark:text-white">Payment History</h2>
+                                    <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
+                                        <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
+                                    </button>
+                                </div>
+                                <div>
+                                    <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Recent payments history</p>
+                                </div>
+                            </div>
+                            <div class="w-full overflow-x-auto"> 
+                                <table class="min-w-[750px] flex flex-col">
+                                    <thead>
+                                        <tr class="w-[100%] flex justify-between border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem]">
+                                            <th class="w-[3rem]"></th>
+                                            <th class="text-start text-[#6F6F6F] text-sm font-medium w-[8rem] dark:text-white">Name</th>
+                                            <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Date</th>
+                                            <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Time</th>
+                                            <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Status</th>
+                                            <th class="text-start text-[#6F6F6F] text-sm font-medium  w-[7rem] dark:text-white">Amount</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="w-[100%] flex justify-between items-center border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-[#596174] dark:hover:bg-bcg-dark">
+                                            <td class="w-[3rem]">
+                                                <img src="assets/images/dribbble.png" alt="dribbble" class="w-[40px] h-[40px] bg-[#FDF2F8] rounded-[50%] p-[0.6rem]">
+                                            </td>
+                                            <td class="w-[8rem]">
+                                                <h3 class="text-sm font-medium dark:text-white">Dribbble Design</h3>
+                                                <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#A8547</p>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">6 Jun, 2025</td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">10:30 AM
+                                            </td>
+                                            <td class="flex items-center gap-[0.4rem] w-[7rem]">
+                                                <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
+                                                <span class="text-sm font-medium dark:text-white">Successful</span>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">89,345.23 USD</td>
+                                        </tr>
+                                        <tr class="w-[100%] flex justify-between items-center border-b border-[#ECEDEA] border-solid py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-bcg-dark">
+                                            <td class="w-[3rem]">
+                                                <img src="assets/images/google.png" alt="google" class="w-[40px] h-[40px] bg-[#EFF6FF] rounded-[50%] p-[0.6rem]">
+                                            </td>
+                                            <td class="w-[8rem]">
+                                                <h3 class="text-sm font-medium dark:text-white">Google Pay</h3>
+                                                <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#9J3KK</p>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">15 Jun, 2025</td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">11:45 PM</td>
+                                            <td class="flex items-center gap-[0.4rem] w-[7rem]">
+                                                <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
+                                                <span class="text-sm font-medium dark:text-white">Successful</span>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">12,345.89 USD</td>
+                                        </tr>
+                                        <tr class="w-[100%] flex justify-between items-center py-[0.9rem] px-[0.3rem] hover:bg-bcg transition-all duration-[0.3s] dark:hover:bg-bcg-dark">
+                                            <td class="w-[3rem]">
+                                                <img src="assets/images/amazon.jpg" alt="amazon" class="w-[40px] h-[40px] bg-[#f3f3f3f6] rounded-[50%] p-[0.6rem]">
+                                            </td>
+                                            <td class="w-[8rem]">
+                                                <h3 class="text-sm font-medium dark:text-white">Amazon shopping</h3>
+                                                <p class="text-[#6F6F6F] text-sm font-medium dark:text-co-500">#122B4</p>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">14 Jun, 2025</td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">10:15 AM</td>
+                                            <td class="flex items-center gap-[0.4rem] w-[7rem]">
+                                                <span class="flex w-[7px] h-[7px] rounded-[50%] bg-green-500"></span>
+                                                <span class="text-sm font-medium dark:text-white">Successful</span>
+                                            </td>
+                                            <td class="text-sm font-medium w-[7rem] dark:text-white">32,123.67 USD</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <!-- dashboard bottom right  -->
+                        <div class="dashboard-bottom-right w-[28%] p-[1rem] border-solid flex flex-col gap-[1.5rem] bg-white rounded-[2rem] dark:bg-bcg-card" data-search="amount of oredit">
+                            <!-- dashboard bottom right header -->
+                            <div class="py-[1rem] flex flex-col gap-[1rem]">
+                                <div class="flex items-center justify-start gap-[0.7rem]">
+                                    <div>
+                                        <button type="button"> 
+                                            <i class="fas fa-credit-card w-[2.5rem] h-[2.5rem] grid place-items-center bg-bcg rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
+                                        </button>
+                                    </div>
+                                    <div>
+                                        <h2 class="text-[16px] font-semibold dark:text-white">Amount of credit</h2>
+                                        <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Total refund amount with fee</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-start gap-[0.7rem]">
+                                    <p class="count-number text-[28px] font-semibold dark:text-white">$8,945.<span class="text-[#6F6F6F] dark:text-white">89</span></p>
+                                    <p class="count-number text-[12px] bg-co-100 text-co-500 font-bold px-[0.6rem] py-[0.2rem] rounded-[3rem]">+12.8%</p>
+                                </div>
+                            </div>
+                            <!-- dashboard bottom right footer -->
+                            <div class="p-[1rem] bg-bcg flex flex-col gap-[1.5rem] rounded-[2rem] dark:bg-bcg-dark">
+                                <div> 
+                                    <div class="flex justify-between items-center">
+                                        <h2 class="text-[17px] font-semibold dark:text-white">Mandatory Payments</h2>
+                                        <button type="button" class="expand-card hover:translate-y-[-0.2rem] transition-all duration-[0.5s]"> 
+                                            <i class="fas fa-arrow-up-right-from-square w-[2.5rem] h-[2.5rem] grid place-items-center bg-white rounded-[50%] text-sm text-[#6F6F6F] dark:bg-[#596174] dark:text-white"></i>
+                                        </button>
+                                    </div>
+                                    <div>
+                                        <p class="text-[13px] font-normal text-[#6F6F6F] dark:text-co-500">Recent payments</p>
+                                    </div>
+                                </div>
+                                <div class="relative flex items-center justify-start py-[0.6rem]">
+                                    <img src="assets/images/Customers1.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] max-sm:hidden">
+                                    <img src="assets/images/Customers2.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[0.8rem] max-sm:w-[2.5rem] max-sm:h-[2.5rem]">
+                                    <img src="assets/images/Customers3.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[1.6rem] max-sm:w-[2.5rem] max-sm:h-[2.5rem]">
+                                    <img src="assets/images/Customers4.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[2.1rem] max-sm:w-[2.5rem] max-sm:h-[2.5rem]">
+                                    <button type="button" id="more-payments-btn" class="bg-co-500 flex items-center justify-center w-[3rem] h-[3rem] rounded-[50%] text-sm text-co-50 -translate-x-[2.7rem] max-sm:w-[2.5rem] max-sm:h-[2.5rem]">+2</button>
+                                    <div id="more-payments-popup" class="hidden absolute top-[4rem] left-[8rem] z-[50] bg-white dark:bg-bcg-card rounded-[1rem] shadow-lg p-[1rem] min-w-[180px] max-sm:left-[0]">
+                                        <p class="text-sm font-semibold dark:text-white mb-[0.8rem]"> More Payments</p>
+                                        <div class="flex items-center gap-[0.7rem] mb-[0.7rem]">
+                                            <img src="assets/images/Customers5.png" alt="Customer 5" class="w-[2.5rem] h-[2.5rem] rounded-[50%] object-cover">
+                                            <p class="text-sm dark:text-white">+1 Customer</p>
                                         </div>
-                                        <div class="relative flex items-center justify-start py-[0.6rem]">
-                                            <img src="assets/images/Customers1.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%]">
-                                            <img src="assets/images/Customers2.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[0.8rem]">
-                                            <img src="assets/images/Customers3.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[1.6rem]">
-                                            <img src="assets/images/Customers4.jpg" alt="" class="w-[3rem] h-[3rem] rounded-[50%] -translate-x-[2.1rem]">
-                                            <button type="button" id="more-payments-btn" class="bg-co-500 flex items-center justify-center w-[3rem] h-[3rem] rounded-[50%] text-sm text-co-50 -translate-x-[2.7rem]">+2</button>
-                                            <div id="more-payments-popup" class="hidden absolute top-[4rem] left-[8rem] z-[50] bg-white dark:bg-bcg-card rounded-[1rem] shadow-lg p-[1rem] min-w-[180px]">
-                                                <p class="text-sm font-semibold dark:text-white mb-[0.8rem]">
-                                                    More Payments
-                                                </p>
-                                                <div class="flex items-center gap-[0.7rem] mb-[0.7rem]">
-                                                    <img src="assets/images/Customers5.png" alt="Customer 5" class="w-[2.5rem] h-[2.5rem] rounded-[50%] object-cover">
-                                                    <p class="text-sm dark:text-white">
-                                                        Customer 5
-                                                    </p>
-                                                </div>
-                                                <div class="flex items-center gap-[0.7rem]">
-                                                    <img src="assets/images/Customers6.png" alt="Customer 6" class="w-[2.5rem] h-[2.5rem] rounded-[50%] object-cover">
-                                                    <p class="text-sm dark:text-white">
-                                                        Customer 6
-                                                    </p>
-                                                </div>
-                                            </div>
+                                        <div class="flex items-center gap-[0.7rem]">
+                                            <img src="assets/images/Customers6.png" alt="Customer 6" class="w-[2.5rem] h-[2.5rem] rounded-[50%] object-cover">
+                                            <p class="text-sm dark:text-white">+1 Customer</p>
                                         </div>
                                     </div>
                                 </div>

@@ -27,89 +27,28 @@ ul{
     width: 90% !important;
     margin: auto;
 }
-header .container{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border: none;
-}
-@media (min-width:975px) and (max-width: 1115px){
+@media (min-width:768px) and (max-width: 1115px){
     .dashboard-content{
         flex-direction: column !important;
-        gap: 2rem !important;
+        gap: 2rem !important;      
     }
-    .dashboard-left{
+    .dashboard-top{
         width: 100% !important;
     }
-    .dashboard-right{
+    .dashboard-bottom{
         width: 100% !important;
         flex-direction: row !important;
     }
-    .dashboard-right-top{
+    .dashboard-top-right{
         width: 59% !important;
     }
-    .dashboard-right-bottom{
+    .dashboard-bottom-right{
         width: 39% !important;
-    }
-}
-@media (max-width: 1024px){
-    header{
-        position: relative;
-    }
-    nav{
-        position: absolute;
-        top: 90%;
-        right: -100%;
-        z-index: 8;
-        width: 30%;
-        height: 78vh;
-        box-shadow: 0px 0px 10px rgba(0,0,0,0.1);   
-        background-color: transparent;
-        transition: all 0.7s ease-in-out;
-    }
-    nav.nav-open{
-        right: 0;
-    }
-    nav ul{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem !important;
-        height: 100%;
-        border-radius: 0 !important;
-    }
-    nav ul li{
-        width: 100%;
-    }
-    nav ul li .nav-link{
-        display: block !important;
-        width: 100% !important;
-        text-align: center;
-    }
-    .div-mobail{
-        display: flex !important;
-        z-index: 9 !important;
-    }
-    .div-mobail button{
-        background-color: white;
-        width: 2.5rem;
-        height: 2.5rem;
-        display: grid;
-        place-items: center;
-        border-radius: 50%;
-        box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
-    }
-        nav ul li .nav-link:hover{
-        background-color: #33b470 !important;
     }
 }
 @media (max-width: 600px){
     .container{
     width: 94% !important;
-    }
-    nav{
-        width: 50%;
     }
     header .container .logo-header img{
         width: 28px !important;
@@ -144,9 +83,6 @@ header .container{
     .container{
     width: 98% !important;
     }
-    nav{
-        width: 100%;
-    }
     header .container {
         flex-direction: column;
         gap: 1rem;
@@ -163,29 +99,52 @@ header .container{
     .child-sidebar ul li a i{
         width: 2.3rem !important;
         height: 2.3rem !important;
-    }
+    }   
 }
 @media (max-width: 975px) {
-    body {
-        overflow-x: hidden;
-    }
-    .dashboard-scroll {
-        width: 100%;
-        /* max-width: 100%; */
-        overflow-x: auto;
-        overflow-y: visible;
-    }
-    .dashboard-inner {
-        width: 1203px;
-        min-width: 1203px;
-        max-width: none;
-        flex-shrink: 0;
-    }
-      [data-search="engagement rate"].fixed .chart-scroll {
+    [data-search="engagement rate"].fixed .chart-scroll {
         overflow-x: auto;
     }
-
     [data-search="engagement rate"].fixed .chart-scroll-content {
         min-width: 700px;
     }
+}
+@media (max-width: 1200px){
+    .dashboard-top{
+        flex-direction: column !important;
+    }
+    .dashboard-top > div{
+        width: 100% !important;
+    }
+    .dashboard-bottom{
+        flex-direction: column !important;
+    }
+    .dashboard-bottom > div{
+        width: 100% !important;
+    }
+}
+@media (max-width: 900px){
+    .dashboard-top-visa{
+        flex-direction: column !important;
+        gap: 1rem !important;
+    }
+    .dashboard-top-visa > div{
+        width: 100% !important;
+    }
+    .div-visa-card{
+        flex-direction: row !important;
+        align-items: center;
+    }
+    .div-visa-card > div{
+        width: 49% !important;
+        height: max-content !important;
+    } 
+}
+@media (max-width: 900px){
+    .div-visa-card{
+        flex-direction: column !important;
+    }
+    .div-visa-card > div{
+        width: 100% !important;
+    } 
 }
