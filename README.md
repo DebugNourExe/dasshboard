@@ -9,7 +9,7 @@ A modern and interactive financial dashboard interface built to display financia
 
 ## Preview
 
-Coming soon.
+![Dashboard Preview](assets/images/dashboard-preview.png)
 
 ## Features
 
